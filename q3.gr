@@ -1,0 +1,13 @@
+1 S NP VP
+0.5 NP D N
+0.5 NP NP PP
+0.5 VP V NP
+0.5 VP VP PP
+1 PP P NP
+1 D the
+1 D a
+1 N man
+1 N soldier
+1 N gun
+1 V shot
+1 P with
